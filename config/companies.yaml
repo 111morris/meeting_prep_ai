@@ -1,0 +1,25 @@
+# Reviewed companies per mode. Aliases are used for retrieval and mention search,
+# never for attribution: attribution comes only from approved registry rows.
+fixture:
+  - company_id: demo_battery
+    display_name: Demo Battery Company (synthetic)
+    aliases: [Demo Battery Company, Demo Battery, DBC]
+    markets: [BE]
+  - company_id: other_fixture
+    display_name: Other Fixture Co (synthetic)
+    aliases: [Other Fixture Co, Other Fixture]
+    markets: [BE]
+
+live:
+  - company_id: bnewable
+    display_name: Bnewable
+    aliases: [Bnewable NV, Bnewable BV]
+    markets: [BE]
+  - company_id: yuso
+    display_name: Yuso
+    aliases: [Yuso BV]
+    markets: [BE]
+  - company_id: flexcity
+    display_name: Flexcity
+    aliases: [Flexcity SA]
+    markets: [BE]

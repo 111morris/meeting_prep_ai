@@ -1,0 +1,8 @@
+# Verified with Python 3.14.8 on Windows 11 (2026-11-22).
+beautifulsoup4==4.15.0
+httpx==0.28.1
+pdfplumber==0.11.11
+pydantic==2.14.4
+PyYAML==6.0.4
+streamlit==1.67.0
+pytest==9.2.0

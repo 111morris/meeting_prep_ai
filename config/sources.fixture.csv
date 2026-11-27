@@ -1,0 +1,8 @@
+source_id,url,company_ids,publisher,source_type,market,language,date_hint,approved_scope,origin_group,attributed_org,refresh_hours,enabled,approval_notes
+fx_demo_announcement,fixture://demo_announcement.html,demo_battery,Demo Battery Company (synthetic),company_announcement,BE,en,,selector:article,fx_demo_project,Demo Battery Company,24,true,SYNTHETIC FIXTURE
+fx_demo_announcement_mirror,fixture://demo_announcement_mirror.html,demo_battery,Example Energy News (synthetic),news_article,BE,en,,selector:article,fx_demo_project,Demo Battery Company,24,true,SYNTHETIC FIXTURE mirror of the announcement
+fx_demo_about,fixture://demo_about.html,demo_battery,Demo Battery Company (synthetic),company_page,BE,en,,selector:main,,Demo Battery Company,24,true,SYNTHETIC FIXTURE undated page
+fx_demo_position_2025,fixture://demo_position_2025.html,demo_battery,Demo Battery Company (synthetic),company_statement,BE,en,,selector:article,,Demo Battery Company,24,true,SYNTHETIC FIXTURE historical position
+fx_consultation_demo,fixture://demo_consultation.pdf,demo_battery,Example TSO (synthetic),consultation_report,BE,en,2026-07-14,pages:2-2,fx_consultation,Demo Battery Company,24,true,SYNTHETIC FIXTURE page 2 is the Demo Battery reply
+fx_consultation_other,fixture://demo_consultation.pdf,other_fixture,Example TSO (synthetic),consultation_report,BE,en,2026-07-14,pages:3-3,fx_consultation,Other Fixture Co,24,true,SYNTHETIC FIXTURE page 3 is the Other Fixture reply
+fx_disabled_example,fixture://does_not_exist.html,demo_battery,Nobody,company_announcement,BE,en,,,,,24,false,disabled row must never be fetched

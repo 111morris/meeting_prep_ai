@@ -1,0 +1,79 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 226 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+50 790 Td
+(SYNTHETIC FIXTURE - Example TSO \(synthetic\)) Tj T*
+(Consultation report on FCR technical conditions for BSPs) Tj T*
+(Published 14 July 2026. This report lists non-confidential replies.) Tj T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 432 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+50 790 Td
+(Reply 1: Demo Battery Company) Tj T*
+(SYNTHETIC FIXTURE. Demo Battery Company requests that the prequalification) Tj T*
+(requirements for smaller assets below 1 MW be reviewed, because the current) Tj T*
+(test duration is disproportionate for battery storage. Demo Battery Company) Tj T*
+(supports the proposal on the condition that aggregated portfolios can be) Tj T*
+(prequalified together.) Tj T*
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 269 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+50 790 Td
+(Reply 2: Other Fixture Co) Tj T*
+(SYNTHETIC FIXTURE. Other Fixture Co opposes the proposed change to the) Tj T*
+(FCR settlement rules and asks for a transition period. Other Fixture Co) Tj T*
+(operates a 50 MWh battery portfolio.) Tj T*
+ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000350 00000 n 
+0000000627 00000 n 
+0000000753 00000 n 
+0000001236 00000 n 
+0000001362 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+1682
+%%EOF
